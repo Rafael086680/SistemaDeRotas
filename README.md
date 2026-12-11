@@ -34,7 +34,7 @@ Os prédios podem ser escolhidos **pelo número ou pelo nome**, e a comparação
 ## Mapa do campus
 
 ```mermaid
-graph LR
+graph LR 
     B["Bloco B"] ---|240 m| L["Laboratório"]
     L ---|210 m| A["Bloco A"]
     A ---|190 m| R["Refeitório"]
