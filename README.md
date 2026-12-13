@@ -14,7 +14,7 @@
 ---
 
 ## Sobre o projeto
-
+ 
 Trabalho da **N3 da disciplina de Estrutura de Dados** na **Católica de Santa Catarina**.
 
 O campus é modelado como um **grafo ponderado e não direcionado**: cada prédio é um vértice e cada caminho entre prédios é uma aresta com a distância em metros. A partir disso, o programa permite consultar o mapa, calcular a menor rota entre dois prédios e verificar se existe conexão entre eles, tudo por um menu interativo no terminal.
